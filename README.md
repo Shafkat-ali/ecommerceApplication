@@ -2,6 +2,8 @@
 
 A responsive static ecommerce template for boutiques, lifestyle brands, creators, and small retail businesses.
 
+https://shafkat-ali.github.io/ecommerceApplication/
+
 ## Pages
 
 - `index.html` - storefront homepage with hero, category cards, and client-ready selling sections.
