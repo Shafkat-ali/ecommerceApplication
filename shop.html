@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop | North & Co.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="North and Co home">
+      <span class="brand-mark">NC</span>
+      <span><strong>North & Co.</strong><small>Modern Commerce</small></span>
+    </a>
+    <nav aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a class="active" href="shop.html">Shop</a>
+      <a href="checkout.html">Cart <span class="cart-count" data-cart-count>0</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero compact">
+      <p class="eyebrow">PRODUCT CATALOG</p>
+      <h1>Shop curated products for a modern online store.</h1>
+      <p>Filter by category, add demo products to the cart, and continue through checkout.</p>
+    </section>
+
+    <section class="shop-tools">
+      <div class="search-wrap">
+        <label for="productSearch">Search products</label>
+        <input id="productSearch" type="search" placeholder="Search backpack, candle, apparel...">
+      </div>
+      <div class="filter-buttons" aria-label="Product filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="Accessories">Accessories</button>
+        <button class="filter" data-filter="Home">Home</button>
+        <button class="filter" data-filter="Apparel">Apparel</button>
+        <button class="filter" data-filter="Tech">Tech</button>
+      </div>
+    </section>
+
+    <section class="product-grid" id="productGrid" aria-live="polite"></section>
+  </main>
+
+  <aside class="cart-toast" id="cartToast" role="status" aria-live="polite"></aside>
+
+  <footer>
+    <strong>North & Co.</strong>
+    <span>Products, cart, and checkout are demo-ready for client customization.</span>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

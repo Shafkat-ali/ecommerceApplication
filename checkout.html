@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart & Checkout | North & Co.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="North and Co home">
+      <span class="brand-mark">NC</span>
+      <span><strong>North & Co.</strong><small>Modern Commerce</small></span>
+    </a>
+    <nav aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a class="active" href="checkout.html">Cart <span class="cart-count" data-cart-count>0</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero compact checkout-hero">
+      <div>
+        <p class="eyebrow">CART & CHECKOUT</p>
+        <h1>A practical order flow for ecommerce clients.</h1>
+        <p>Review cart items, update quantities, and submit a demo checkout request.</p>
+      </div>
+      <img src="assets/images/fulfillment.png" alt="Packing an online order in a small ecommerce workspace">
+    </section>
+
+    <section class="checkout-layout">
+      <div class="cart-card">
+        <div class="section-heading">
+          <h2>Your Cart</h2>
+          <button class="ghost-button" id="clearCart" type="button">Clear</button>
+        </div>
+        <div id="cartItems" class="cart-items" aria-live="polite"></div>
+      </div>
+
+      <form class="checkout-form" id="checkoutForm">
+        <h2>Customer Details</h2>
+        <div class="form-grid">
+          <label>Full name
+            <input name="name" required placeholder="Your name">
+          </label>
+          <label>Email
+            <input name="email" type="email" required placeholder="you@example.com">
+          </label>
+          <label>Phone
+            <input name="phone" placeholder="(555) 000-0000">
+          </label>
+          <label>Shipping city
+            <input name="city" required placeholder="City, State">
+          </label>
+        </div>
+        <label>Order notes
+          <textarea name="notes" rows="4" placeholder="Delivery notes or product questions"></textarea>
+        </label>
+        <div class="summary-box">
+          <div><span>Subtotal</span><strong id="subtotal">$0.00</strong></div>
+          <div><span>Shipping</span><strong id="shipping">$0.00</strong></div>
+          <div class="total"><span>Total</span><strong id="total">$0.00</strong></div>
+        </div>
+        <button class="button primary full" type="submit">Submit Demo Order</button>
+        <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <strong>North & Co.</strong>
+    <span>Static ecommerce demo with local cart and order request storage.</span>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
